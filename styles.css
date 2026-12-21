@@ -74,3 +74,29 @@ header nav.open,details[open] p{animation:drop .3s ease}
 .from{display:block;font-weight:700;margin:0 0 12px}.note{font-size:.88rem;max-width:760px}.enquire .btn{flex:1;text-align:center}
 @media(max-width:760px){.how{grid-template-columns:1fr}.enquire .btn{flex-basis:100%}}
 .ab-partner img,.cg{border-radius:0}.ab-partner img{max-width:240px;justify-self:center}.cg{width:200px;margin:8px 8px 8px 0}
+
+
+/* Social footer refresh */
+.social-section{border-top:1px solid rgba(0,168,107,.28);margin-top:38px;padding:36px 0 28px;display:grid;grid-template-columns:minmax(220px,.85fr) minmax(0,1.15fr);gap:28px;align-items:center}
+.social-intro{max-width:420px}
+footer .social-kicker{margin:0 0 8px;color:#62e3a0;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+footer .social-intro h2{margin:0 0 10px;color:var(--m);font-size:clamp(1.55rem,2.6vw,2.1rem);line-height:1.15}
+footer .social-intro>p:last-child{margin:0;color:rgba(234,247,240,.76);font-size:.94rem;line-height:1.65;max-width:390px}
+.social-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;min-width:0}
+footer a.social-card{display:flex;align-items:center;gap:13px;min-width:0;padding:17px 16px;border:1px solid rgba(0,168,107,.34);border-radius:16px;background:rgba(234,247,240,.055);color:var(--m);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.10);transition:transform .22s ease,border-color .22s ease,background .22s ease,box-shadow .22s ease}
+footer a.social-card:hover{transform:translateY(-3px);border-color:var(--e);background:rgba(0,168,107,.13);box-shadow:0 12px 28px rgba(0,168,107,.16)}
+.social-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border:1px solid rgba(0,168,107,.28);border-radius:12px;background:rgba(0,168,107,.15);color:#62e3a0}
+.social-symbol{width:22px;height:22px;margin:0;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.social-facebook{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.social-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:4px}
+.social-platform{font-size:.98rem;font-weight:700;line-height:1.25;color:var(--m)}
+.social-handle{font-size:.78rem;line-height:1.35;color:rgba(234,247,240,.68);overflow-wrap:anywhere}
+.social-action{display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;color:#62e3a0;font-size:.76rem;font-weight:700;white-space:nowrap}
+.social-arrow{width:15px;height:15px;margin:0;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .22s ease}
+.social-card:hover .social-arrow{transform:translate(2px,-2px)}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid rgba(234,247,240,.14);padding-top:20px;color:rgba(234,247,240,.66);font-size:.84rem}
+footer .footer-bottom p{margin:0;color:inherit}
+.footer-bottom>span{color:#62e3a0;font-weight:600;white-space:nowrap}
+@media(max-width:900px){.social-section{grid-template-columns:1fr;gap:20px}.social-intro{max-width:620px}}
+@media(max-width:560px){.social-section{margin-top:30px;padding:28px 0 22px}.social-cards{grid-template-columns:1fr;gap:10px}footer a.social-card{padding:15px}.footer-bottom{align-items:flex-start;flex-direction:column;gap:7px;padding-top:16px}}
+@media(prefers-reduced-motion:reduce){footer a.social-card,.social-arrow{transition:none}}
